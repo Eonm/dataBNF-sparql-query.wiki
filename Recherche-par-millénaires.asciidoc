@@ -1,0 +1,11 @@
+# Syntaxe
+
+> **Chiffre Arabe**e millénaire avant J.-C.
+
+```
+	1er millénaire avant J.-C.
+
+	1er millénaire
+
+	2e millénaire	
+```
